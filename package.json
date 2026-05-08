@@ -1,0 +1,20 @@
+{
+  "name": "opencode-plugin-token-saving-hooks",
+  "version": "1.0.0",
+  "description": "Token-saving OpenCode plugin: Read dedup, diff guard, bash dedup, session compacting",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": ">=1.0.0"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "^1.14.41",
+    "typescript": "^5.0.0"
+  },
+  "keywords": ["opencode", "opencode-plugin", "token-saving", "hooks"],
+  "license": "MIT"
+}
